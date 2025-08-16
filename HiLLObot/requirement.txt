@@ -1,0 +1,5 @@
+streamlit
+SpeechRecognition
+pyaudio
+gTTS
+playsound==1.2.2
